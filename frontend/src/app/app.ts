@@ -16,6 +16,6 @@ export class App implements OnInit {
   }
 
   addAccount (username: string): void {
-    this.accountService.createAccount(username).subscribe(newAccount => this.accounts.push(newAccount));
+    this.accountService.createAccount(username).subscribe(newAccount => this.accounts = [...this.accounts, newAccount]);
   }
 }
